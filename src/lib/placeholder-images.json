@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "714",
+      "description": "South along Hinds Highway from Lagmhor Rd",
+      "imageUrl": "https://images.unsplash.com/photo-1611147533125-9ca445f32036?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoaWdod2F5JTIwdHJhZmZpY3xlbnwwfHx8fDE3NjY1NTg3MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "highway traffic"
+    },
+    {
+      "id": "1",
+      "description": "SH1 Northern Mwy at Fanshawe St",
+      "imageUrl": "https://images.unsplash.com/photo-1608518429653-38752fc0e358?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaXR5JTIwaGlnaHdheXxlbnwwfHx8fDE3NjY1MTgyNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city highway"
+    },
+    {
+      "id": "2",
+      "description": "SH1 looking south towards Newmarket Viaduct",
+      "imageUrl": "https://images.unsplash.com/photo-1651519523604-678957c507ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx2aWFkdWN0JTIwYnJpZGdlfGVufDB8fHx8MTc2NjU1ODcxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "viaduct bridge"
+    },
+    {
+      "id": "3",
+      "description": "SH1 Southern Mwy at Penrose",
+      "imageUrl": "https://images.unsplash.com/photo-1757372429933-7a7d3aef830c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb3RvcndheSUyMHRyYWZmaWN8ZW58MHx8fHwxNzY2NTU4NzE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "motorway traffic"
+    },
+    {
+      "id": "4",
+      "description": "SH16 at Great North Road",
+      "imageUrl": "https://images.unsplash.com/photo-1585821073984-23f61225e66e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx1cmJhbiUyMHJvYWR8ZW58MHx8fHwxNzY2NTU4NzE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "urban road"
+    },
+    {
+      "id": "5",
+      "description": "SH20 at Queenstown Road",
+      "imageUrl": "https://images.unsplash.com/photo-1587648428975-df01f9aceee6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyb2FkJTIwaW50ZXJzZWN0aW9ufGVufDB8fHx8MTc2NjU1ODcxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "road intersection"
+    },
+    {
+      "id": "101",
+      "description": "SH1 at Transmission Gully",
+      "imageUrl": "https://images.unsplash.com/photo-1717705728409-7a55476d9f91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxndWxseSUyMHJvYWR8ZW58MHx8fHwxNzY2NTU4NzE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gully road"
+    },
+    {
+      "id": "102",
+      "description": "SH2 at Melling",
+      "imageUrl": "https://images.unsplash.com/photo-1699620219612-f846c2278d5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3VidXJiYW4lMjByb2FkfGVufDB8fHx8MTc2NjU1ODcxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "suburban road"
+    },
+    {
+      "id": "201",
+      "description": "SH1 Christchurch Southern Motorway at Halswell Junction Rd",
+      "imageUrl": "https://images.unsplash.com/photo-1729879679733-8ca2ac28fcc3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb3RvcndheSUyMGp1bmN0aW9ufGVufDB8fHx8MTc2NjU1ODcxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "motorway junction"
+    },
+    {
+      "id": "202",
+      "description": "SH73 at Yaldhurst",
+      "imageUrl": "https://images.unsplash.com/photo-1636647511839-485f7ad7494a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxydXJhbCUyMHJvYWR8ZW58MHx8fHwxNzY2NDk2MDgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rural road"
+    },
+    {
+      "id": "301",
+      "description": "SH1 Dunedin Southern Mwy at Andersons Bay Rd",
+      "imageUrl": "https://images.unsplash.com/photo-1757372429933-7a7d3aef830c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaXR5JTIwbW90b3J3YXl8ZW58MHx8fHwxNzY2NTU4NzE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city motorway"
+    },
+    {
+      "id": "401",
+      "description": "SH29 Kaimai Range",
+      "imageUrl": "https://images.unsplash.com/photo-1637139498630-9a580b24fa75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb3VudGFpbiUyMHJvYWR8ZW58MHx8fHwxNzY2NTE4Mzk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain road"
+    },
+    {
+      "id": "501",
+      "description": "SH1 at Taupiri",
+      "imageUrl": "https://images.unsplash.com/photo-1606586593596-5308e16d0a48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGlnaHdheSUyMHJpdmVyfGVufDB8fHx8MTc2NjU1ODcxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "highway river"
+    }
+  ]
 }
