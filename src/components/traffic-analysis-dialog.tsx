@@ -13,9 +13,11 @@ import {
 import { Button } from '@/components/ui/button';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { summarizeRouteTraffic, alertUserToSlowTraffic } from '@/ai/flows';
+import type { SummarizeRouteTrafficInput, AlertUserToSlowTrafficInput } from '@/ai/flows';
 import { Alert, AlertDescription, AlertTitle } from './ui/alert';
 import { Loader2, Sparkles, Siren } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 interface TrafficAnalysisDialogProps {
   isOpen: boolean;
@@ -43,6 +45,19 @@ export function TrafficAnalysisDialog({
   const [result, setResult] = useState<AnalysisResult | null>(null);
   const { toast } = useToast();
 
+  const toDataURL = (url: string) =>
+    fetch(url)
+      .then((response) => response.blob())
+      .then(
+        (blob) =>
+          new Promise<string>((resolve, reject) => {
+            const reader = new FileReader();
+            reader.onloadend = () => resolve(reader.result as string);
+            reader.onerror = reject;
+            reader.readAsDataURL(blob);
+          })
+      );
+
   const handleAnalyze = async () => {
     if (!selectedHighway) return;
 
@@ -62,29 +77,26 @@ export function TrafficAnalysisDialog({
     }
 
     try {
-      const cameraDetails = routeCameras.map(c => ({
-        name: c.name,
-        description: c.description,
-        imageUrl: c.imageUrl, // The AI flow can handle relative URLs if it's trained to.
-      }));
+      const cameraDetails = routeCameras.map(c => {
+        const placeholder = PlaceHolderImages.find(p => p.id === c.id);
+        return {
+            name: c.name,
+            description: c.description,
+            imageUrl: placeholder?.imageUrl ?? c.imageUrl,
+        }
+      });
       
       const summaryPromise = summarizeRouteTraffic({
         routeDescription: `Traffic on ${selectedHighway}`,
         cameraDetails: cameraDetails,
       });
-
-      // The AI needs data URIs, but we'll use placeholder URLs for now.
-      // This will likely need to be addressed in a real application.
-      const toDataURL = (url: string) => fetch(url)
-        .then(response => response.blob())
-        .then(blob => new Promise<string>((resolve, reject) => {
-          const reader = new FileReader();
-          reader.onloadend = () => resolve(reader.result as string);
-          reader.onerror = reject;
-          reader.readAsDataURL(blob);
-        }));
-
-      const cameraImageUrls = await Promise.all(routeCameras.slice(0, 5).map(c => toDataURL(c.imageUrl).catch(() => '')));
+      
+      const cameraImageUrls = await Promise.all(
+        routeCameras.slice(0, 5).map(c => {
+            const placeholder = PlaceHolderImages.find(p => p.id === c.id);
+            return toDataURL(placeholder?.imageUrl ?? c.imageUrl).catch(() => '');
+        })
+      );
 
       const alertPromise = alertUserToSlowTraffic({
         routeDescription: `Traffic on ${selectedHighway}`,
