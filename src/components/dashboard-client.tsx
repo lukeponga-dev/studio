@@ -1,7 +1,7 @@
 "use client";
 
 import type { Camera, Region } from '@/lib/types';
-import { useState, useMemo, useCallback } from 'react';
+import { useState, useMemo, useCallback, useId } from 'react';
 import {
   Sidebar,
   SidebarContent,
@@ -47,6 +47,7 @@ export function DashboardClient({ cameras, regions, highways }: DashboardClientP
   const [showFavorites, setShowFavorites] = useState(false);
   const { favorites, toggleFavorite, isLoaded } = useFavorites();
   const [isAnalysisDialogOpen, setAnalysisDialogOpen] = useState(false);
+  const regionSelectId = useId();
 
   const handleRefresh = () => {
     // In a real app, this would re-fetch data.
@@ -82,7 +83,7 @@ export function DashboardClient({ cameras, regions, highways }: DashboardClientP
           <Logo />
         </SidebarHeader>
         <Separator />
-        <SidebarContent asChild>
+        <SidebarContent>
           <ScrollArea>
             <SidebarMenu>
               <SidebarMenuItem>
@@ -118,8 +119,10 @@ export function DashboardClient({ cameras, regions, highways }: DashboardClientP
                     setSelectedRegion(value);
                     setShowFavorites(false);
                   }}
+                  name="region-select"
+                  autoComplete="off"
                 >
-                  <SelectTrigger disabled={showFavorites}>
+                  <SelectTrigger disabled={showFavorites} id={regionSelectId}>
                     <SelectValue placeholder="Select Region" />
                   </SelectTrigger>
                   <SelectContent>
